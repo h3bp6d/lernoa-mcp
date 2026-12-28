@@ -1,4 +1,6 @@
 # Lernoa MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-h3bp6d-lernoa-mcp-44e7431d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-h3bp6d-lernoa-mcp-44e7431d)
+
 
 Connect Claude, ChatGPT, Cursor, VS Code or any other MCP client to your [Lernoa](https://lernoa.com) account. The assistant can then build courses and flashcard decks for you, file them under subjects, upload documents and read your study activity, all inside your own account.
 
